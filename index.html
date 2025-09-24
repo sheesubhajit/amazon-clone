@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="navbar">
+      <div class="logo">
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon"></a>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="search-box" placeholder="Search Amazon">
+        <button id="search-btn">🔍</button>
+      </div>
+
+      <div class="nav-links">
+        <a href="#">Sign In</a>
+        <a href="#">Returns & Orders</a>
+        <a href="#">Cart 🛒 (<span id="cart-count">0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero Banner ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Amazon Clone</h1>
+      <p>Shop the best deals today!</p>
+    </div>
+  </section>
+
+  <!-- ===== Filter & Dark Mode ===== -->
+  <section class="top-controls">
+    <div class="filter">
+      <label for="category">Filter:</label>
+      <select id="category">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="accessories">Accessories</option>
+      </select>
+    </div>
+    <button id="dark-toggle">🌙 Dark Mode</button>
+  </section>
+
+  <!-- ===== Products ===== -->
+  <main>
+    <h2>Featured Products</h2>
+    <div class="products" id="product-list">
+      <!-- Products loaded by JS -->
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>Amazon Clone © 2025 | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
